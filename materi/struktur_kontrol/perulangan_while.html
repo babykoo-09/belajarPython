@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perulangan While - Belajar Python</title>
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1><a href="../../index.html">Belajar Python</a></h1>
+            <p>Panduan Pemrograman Python Open Source</p>
+        </div>
+    </header>
+
+    <div class="main-layout container">
+        <aside class="sidebar">
+            <nav class="navigation">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="../../index.html" class="nav-link">Home</a></li>
+                    <li><a href="../../roadmap.html" class="nav-link">Roadmap</a></li>
+                    <li><a href="../index.html" class="nav-link">Materi</a></li>
+                    <li><a href="../../projects.html" class="nav-link">Project Mini</a></li>
+                    <li><a href="../../kontribusi.html" class="nav-link">Kontribusi</a></li>
+                    <li><a href="../../tentang.html" class="nav-link">Tentang</a></li>
+                </ul>
+                 <a href="../index.html" class="nav-link"><strong>&larr; Kembali ke Daftar Materi</strong></a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <article class="card">
+                <h2>Perulangan While</h2>
+                <p>
+                    Perulangan <code>while</code> (artinya "selama") akan terus menjalankan sebuah blok kode <strong>selama</strong> kondisi yang ditentukan masih bernilai <code>True</code>. Ini sangat berguna kalau kita tidak tahu pasti berapa kali perulangan harus terjadi.
+                </p>
+
+                <h3>Struktur Dasar <code>while</code></h3>
+                <p>Kita butuh sebuah variabel "counter" atau kondisi yang bisa berubah, agar perulangannya bisa berhenti.</p>
+                
+                <h4>Contoh Kode:</h4>
+                <pre><code class="code-variable">angka</span> = <span class="code-number">1</span>
+<span class="code-keyword">while</span> <span class="code-variable">angka</span> <= <span class="code-number">5</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Ini adalah perulangan ke-"</span>, <span class="code-variable">angka</span>)
+    <span class="code-variable">angka</span> = <span class="code-variable">angka</span> + <span class="code-number">1</span>  <span class="code-comment"># Penting! Update nilai variabel agar tidak looping selamanya</span>
+</code></pre>
+                
+                <h4>Contoh Output:</h4>
+                <pre>Ini adalah perulangan ke-1
+Ini adalah perulangan ke-2
+Ini adalah perulangan ke-3
+Ini adalah perulangan ke-4
+Ini adalah perulangan ke-5</pre>
+
+                <h3>Looping dengan Input Pengguna</h3>
+                <p><code>while</code> sering dipakai untuk terus meminta input sampai pengguna memasukkan sesuatu yang kita mau.</p>
+                
+                <h4>Contoh Kode:</h4>
+                <pre><code class="code-variable">jawaban</span> = <span class="code-string">""</span>
+<span class="code-keyword">while</span> <span class="code-variable">jawaban</span> != <span class="code-string">"berhenti"</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Ketik 'berhenti' untuk keluar."</span>)
+    <span class="code-variable">jawaban</span> = <span class="code-function">input</span>(<span class="code-string">"Masukkan perintah: "</span>)
+    <span class="code-function">print</span>(<span class="code-string">"Anda mengetik:"</span>, <span class="code-variable">jawaban</span>)
+
+<span class="code-function">print</span>(<span class="code-string">"Program selesai!"</span>)</code></pre>
+
+                <h4>Contoh Output (Interaktif):</h4>
+                <pre>Ketik 'berhenti' untuk keluar.
+Masukkan perintah: halo
+Anda mengetik: halo
+Ketik 'berhenti' untuk keluar.
+Masukkan perintah: tes
+Anda mengetik: tes
+Ketik 'berhenti' untuk keluar.
+Masukkan perintah: berhenti
+Anda mengetik: berhenti
+Program selesai!</pre>
+
+                <div class="note">
+                    <h4>Catatan Penting: Hati-hati Infinite Loop!</h4>
+                    <p>Pastikan kondisi di dalam <code>while</code> suatu saat bisa menjadi <code>False</code>. Jika tidak, programmu akan berjalan terus-menerus tanpa henti (disebut <em>infinite loop</em>) dan bisa membuat komputermu hang.</p>
+                </div>
+
+                <div class="exercise">
+                    <h4>Latihan Kecil</h4>
+                    <p>Buat program hitung mundur dari 10 sampai 1. Setelah hitungan selesai, tampilkan tulisan "Meluncur!". Gunakan perulangan <code>while</code>.</p>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Proyek Belajar Python Open Source.</p>
+        </div>
+    </footer>
+</body>
+</html>

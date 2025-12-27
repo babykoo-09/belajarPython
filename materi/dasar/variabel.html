@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variabel & Tipe Data - Belajar Python</title>
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1><a href="../../index.html">Belajar Python</a></h1>
+            <p>Panduan Pemrograman Python Open Source</p>
+        </div>
+    </header>
+
+    <div class="main-layout container">
+        <aside class="sidebar">
+            <nav class="navigation">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="../../index.html" class="nav-link">Home</a></li>
+                    <li><a href="../../roadmap.html" class="nav-link">Roadmap</a></li>
+                    <li><a href="../index.html" class="nav-link">Materi</a></li>
+                    <li><a href="../../projects.html" class="nav-link">Project Mini</a></li>
+                    <li><a href="../../kontribusi.html" class="nav-link">Kontribusi</a></li>
+                    <li><a href="../../tentang.html" class="nav-link">Tentang</a></li>
+                </ul>
+                 <a href="../index.html" class="nav-link"><strong>&larr; Kembali ke Daftar Materi</strong></a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <article class="card">
+                <h2>Variabel & Tipe Data</h2>
+                <p>
+                    Variabel itu ibarat kotak penyimpanan yang bisa kamu kasih label nama. Kamu bisa masukin apa aja ke dalamnya: teks, angka, dan lain-lain. Di Python, kamu nggak perlu ribet nentuin tipe kotaknya, Python udah pinter, kok.
+                </p>
+
+                <h3>Tipe Data Dasar</h3>
+                <ul>
+                    <li><strong>String (<code>str</code>):</strong> Buat nyimpen teks. Pakai tanda kutip <code>""</code> atau <code>''</code>.</li>
+                    <li><strong>Integer (<code>int</code>):</strong> Buat angka bulat, nggak pake koma.</li>
+                    <li><strong>Float (<code>float</code>):</strong> Buat angka yang ada koma-komanya (desimal).</li>
+                    <li><strong>Boolean (<code>bool</code>):</strong> Cuma punya dua nilai, <code>True</code> atau <code>False</code>.</li>
+                </ul>
+                
+                <h4>Contoh Kode:</h4>
+                <pre><code class="code-variable">nama_channel</span> = <span class="code-string">"Belajar Python"</span> <span class="code-comment"># Tipe: str</span>
+<code class="code-variable">jumlah_subscriber</span> = <span class="code-number">1000</span>         <span class="code-comment"># Tipe: int</span>
+<code class="code-variable">rating</span> = <span class="code-number">4.9</span>              <span class="code-comment"># Tipe: float</span>
+<code class="code-variable">is_verified</span> = <span class="code-keyword">True</span>             <span class="code-comment"># Tipe: bool</span>
+
+<span class="code-function">print</span>(<span class="code-variable">nama_channel</span>)
+<span class="code-function">print</span>(<span class="code-variable">rating</span>)</code></pre>
+                
+                <h4>Contoh Output:</h4>
+                <pre>Belajar Python
+4.9</pre>
+
+                <h3>Konversi Tipe Data (Casting)</h3>
+                <p>Kadang kita perlu mengubah tipe data, misalnya dari teks angka menjadi angka beneran. Proses ini namanya <em>casting</em>.</p>
+                <h4>Contoh Kode:</h4>
+                <pre><code class="code-variable">angka_str</span> = <span class="code-string">"123"</span>
+<code class="code-variable">angka_int</span> = <span class="code-function">int</span>(<span class="code-variable">angka_str</span>) <span class="code-comment"># Mengubah str ke int</span>
+
+<code class="code-function">print</span>(<span class="code-variable">angka_str</span> * <span class="code-number">2</span>)
+<span class="code-function">print</span>(<span class="code-variable">angka_int</span> * <span class="code-number">2</span>)</code></pre>
+
+                <h4>Contoh Output:</h4>
+                <pre>123123
+246</pre>
+
+                <div class="note">
+                    <h4>Catatan Penting</h4>
+                    <p>Python itu <em>dynamically typed</em>, artinya kamu nggak perlu deklarasiin tipe data secara manual. Tipe data sebuah variabel bisa berubah-ubah seiring jalannya program.</p>
+                </div>
+
+                <div class="exercise">
+                    <h4>Latihan Kecil</h4>
+                    <p>Buat dua variabel, `panjang` dan `lebar`, dengan nilai angka (integer). Lalu, buat variabel ketiga bernama `luas` yang merupakan hasil perkalian keduanya. Tampilkan hasilnya dengan format: "Luas persegi panjang adalah: [nilai luas]".</p>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Proyek Belajar Python Open Source.</p>
+        </div>
+    </footer>
+</body>
+</html>

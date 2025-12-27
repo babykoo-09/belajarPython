@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perulangan For - Belajar Python</title>
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1><a href="../../index.html">Belajar Python</a></h1>
+            <p>Panduan Pemrograman Python Open Source</p>
+        </div>
+    </header>
+
+    <div class="main-layout container">
+        <aside class="sidebar">
+            <nav class="navigation">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="../../index.html" class="nav-link">Home</a></li>
+                    <li><a href="../../roadmap.html" class="nav-link">Roadmap</a></li>
+                    <li><a href="../index.html" class="nav-link">Materi</a></li>
+                    <li><a href="../../projects.html" class="nav-link">Project Mini</a></li>
+                    <li><a href="../../kontribusi.html" class="nav-link">Kontribusi</a></li>
+                    <li><a href="../../tentang.html" class="nav-link">Tentang</a></li>
+                </ul>
+                 <a href="../index.html" class="nav-link"><strong>&larr; Kembali ke Daftar Materi</strong></a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <article class="card">
+                <h2>Perulangan For</h2>
+                <p>
+                    Perulangan <code>for</code> di Python itu elegan banget. Biasanya dipakai buat ngulangin proses pada setiap item dari sebuah urutan (kayak List, Tuple, atau String). Gampangnya, "Untuk setiap item di dalam koleksi ini, lakukan sesuatu."
+                </p>
+
+                <h3>1. Iterasi Lewat String</h3>
+                <p>Kamu bisa ngeloop atau ngulangin proses buat tiap karakter di dalam sebuah string.</p>
+                
+                <h4>Contoh Kode:</h4>
+                <pre><code class="code-keyword">for</span> <span class="code-variable">huruf</span> <span class="code-keyword">in</span> <span class="code-string">"PYTHON"</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Huruf:"</span>, <span class="code-variable">huruf</span>)</code></pre>
+                
+                <h4>Contoh Output:</h4>
+                <pre>Huruf: P
+Huruf: Y
+Huruf: T
+Huruf: H
+Huruf: O
+Huruf: N</pre>
+
+                <h3>2. Iterasi dengan <code>range()</code></h3>
+                <p>Fungsi <code>range()</code> ini berguna banget buat bikin urutan angka. Kamu bisa pakai ini buat ngulangin sesuatu sebanyak N kali.</p>
+                
+                <h4>Contoh Kode:</h4>
+                <pre><code class="code-comment"># range(5) akan menghasilkan urutan dari 0 sampai 4</span>
+<span class="code-keyword">for</span> <span class="code-variable">i</span> <span class="code-keyword">in</span> <span class="code-function">range</span>(<span class="code-number">5</span>):
+    <span class="code-function">print</span>(<span class="code-string">"Perulangan ke:"</span>, <span class="code-variable">i</span>)</code></pre>
+
+                <h4>Contoh Output:</h4>
+                <pre>Perulangan ke: 0
+Perulangan ke: 1
+Perulangan ke: 2
+Perulangan ke: 3
+Perulangan ke: 4</pre>
+                
+                <div class="note">
+                    <h4>Catatan Penting</h4>
+                    <p>Dalam <code>for item in koleksi:</code>, nama <code>item</code> itu bebas kamu tentuin sendiri. Pilihlah nama yang deskriptif. Misalnya, kalau kamu ngeloop daftar buah, lebih baik pakai <code>for buah in daftar_buah:</code> daripada <code>for x in y:</code>.</p>
+                </div>
+
+                <div class="exercise">
+                    <h4>Latihan Kecil</h4>
+                    <p>Buat sebuah program yang mencetak tabel perkalian untuk angka 7. Gunakan perulangan <code>for</code> dan <code>range()</code> untuk menampilkan perkalian dari 7x1 sampai 7x10.</p>
+                    <p>Output yang diharapkan:</p>
+                    <pre>7 x 1 = 7
+7 x 2 = 14
+...
+7 x 10 = 70</pre>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Proyek Belajar Python Open Source.</p>
+        </div>
+    </footer>
+</body>
+</html>

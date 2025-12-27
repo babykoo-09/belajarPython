@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Belajar Python - Belajar Python</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .materi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .materi-kategori {
+            background-color: var(--secondary-color);
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .materi-kategori h3 {
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            color: var(--accent-color);
+        }
+        .materi-kategori ul {
+            list-style: none;
+        }
+        .materi-kategori ul li a {
+            display: block;
+            padding: 8px 0;
+            border-bottom: 1px solid var(--border-color);
+            transition: padding-left 0.3s ease;
+        }
+        .materi-kategori ul li a:hover {
+            padding-left: 10px;
+            background-color: transparent;
+        }
+        .materi-kategori ul li:last-child a {
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1><a href="../index.html">Belajar Python</a></h1>
+            <p>Panduan Pemrograman Python Open Source</p>
+        </div>
+    </header>
+
+    <div class="main-layout container">
+        <aside class="sidebar">
+            <nav class="navigation">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="../index.html" class="nav-link">Home</a></li>
+                    <li><a href="../roadmap.html" class="nav-link">Roadmap</a></li>
+                    <li><a href="index.html" class="nav-link">Materi</a></li>
+                    <li><a href="../projects.html" class="nav-link">Project Mini</a></li>
+                    <li><a href="../kontribusi.html" class="nav-link">Kontribusi</a></li>
+                    <li><a href="../tentang.html" class="nav-link">Tentang</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <article class="card">
+                <h2>Daftar Materi Belajar Python</h2>
+                <p>Semua materi disusun secara bertahap. Pilih kategori di bawah ini untuk memulai petualanganmu!</p>
+            </article>
+            <div class="materi-grid">
+                <div class="materi-kategori">
+                    <h3>1. Dasar-Dasar Python</h3>
+                    <ul>
+                        <li><a href="dasar/variabel.html">Variabel & Tipe Data</a></li>
+                        <li><a href="dasar/operator.html">Operator</a></li>
+                        <li><a href="dasar/input_output.html">Input & Output</a></li>
+                        <li><a href="dasar/komentar.html">Komentar</a></li>
+                    </ul>
+                </div>
+                <div class="materi-kategori">
+                    <h3>2. Struktur Kontrol</h3>
+                    <ul>
+                        <li><a href="struktur_kontrol/percabangan.html">Percabangan If-Else</a></li>
+                        <li><a href="struktur_kontrol/perulangan_for.html">Perulangan For</a></li>
+                        <li><a href="struktur_kontrol/perulangan_while.html">Perulangan While</a></li>
+                    </ul>
+                </div>
+                <div class="materi-kategori">
+                    <h3>3. Struktur Data</h3>
+                    <ul>
+                        <li><a href="#">List (Segera)</a></li>
+                        <li><a href="#">Tuple (Segera)</a></li>
+                        <li><a href="#">Dictionary (Segera)</a></li>
+                        <li><a href="#">Set (Segera)</a></li>
+                    </ul>
+                </div>
+                 <div class="materi-kategori">
+                    <h3>4. Fungsi & Modularitas</h3>
+                    <ul>
+                        <li><a href="#">Definisi Fungsi (Segera)</a></li>
+                        <li><a href="#">Argumen & Return (Segera)</a></li>
+                    </ul>
+                </div>
+                <div class="materi-kategori">
+                    <h3>5. OOP Dasar</h3>
+                    <ul>
+                        <li><a href="#">Class & Object (Segera)</a></li>
+                    </ul>
+                </div>
+                <div class="materi-kategori">
+                    <h3>6. Tools & Lingkungan</h3>
+                    <ul>
+                        <li><a href="#">Instalasi Python (Segera)</a></li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Proyek Belajar Python Open Source.</p>
+        </div>
+    </footer>
+</body>
+</html>

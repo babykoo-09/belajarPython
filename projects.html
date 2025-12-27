@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Mini - Belajar Python</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1><a href="index.html">Belajar Python</a></h1>
+            <p>Panduan Pemrograman Python Open Source</p>
+        </div>
+    </header>
+
+    <div class="main-layout container">
+        <aside class="sidebar">
+            <nav class="navigation">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="roadmap.html" class="nav-link">Roadmap</a></li>
+                    <li><a href="materi/index.html" class="nav-link">Materi</a></li>
+                    <li><a href="projects.html" class="nav-link">Project Mini</a></li>
+                    <li><a href="kontribusi.html" class="nav-link">Kontribusi</a></li>
+                    <li><a href="tentang.html" class="nav-link">Tentang</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <article class="card">
+                <h2>Daftar Project Mini</h2>
+                <p>
+                    Cara terbaik belajar coding adalah dengan langsung bikin sesuatu! Di bawah ini ada beberapa ide project sederhana yang bisa kamu buat untuk melatih skill Python-mu.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>1. Kalkulator Sederhana</h3>
+                <p><strong>Deskripsi:</strong> Buat program yang meminta dua angka dari pengguna, lalu menanyakan operasi apa yang diinginkan (tambah, kurang, kali, bagi). Program kemudian menampilkan hasilnya.</p>
+                <p><strong>Tujuan Pembelajaran:</strong></p>
+                <ul>
+                    <li>Mengambil input dari pengguna (fungsi <code>input()</code>).</li>
+                    <li>Mengubah tipe data dari string ke angka (<code>int()</code> atau <code>float()</code>).</li>
+                    <li>Menggunakan percabangan <code>if-elif-else</code> untuk menentukan operasi.</li>
+                </ul>
+                <p><strong>Langkah-langkah:</strong></p>
+                <ol>
+                    <li>Tampilkan pesan selamat datang.</li>
+                    <li>Minta pengguna memasukkan angka pertama dan simpan dalam variabel.</li>
+                    <li>Minta pengguna memasukkan angka kedua dan simpan dalam variabel.</li>
+                    <li>Minta pengguna memilih operasi (+, -, *, /).</li>
+                    <li>Gunakan `if-elif-else` untuk memeriksa operasi yang dipilih.</li>
+                    <li>Lakukan kalkulasi berdasarkan operasi.</li>
+                    <li>Cetak hasilnya ke layar.</li>
+                    <li>Tambahkan penanganan jika pengguna memasukkan operasi yang tidak valid atau mencoba membagi dengan nol.</li>
+                </ol>
+                <p><strong>Contoh Kode:</strong></p>
+                <pre><code># Program Kalkulator Sederhana
+
+print("=== Kalkulator Sederhana ===")
+
+# Meminta input dari pengguna
+try:
+    angka1 = float(input("Masukkan angka pertama: "))
+    angka2 = float(input("Masukkan angka kedua: "))
+except ValueError:
+    print("Input tidak valid! Harap masukkan angka.")
+else:
+    operasi = input("Pilih operasi (+, -, *, /): ")
+
+    # Logika kalkulator
+    if operasi == '+':
+        hasil = angka1 + angka2
+        print(f"Hasil: {angka1} + {angka2} = {hasil}")
+    elif operasi == '-':
+        hasil = angka1 - angka2
+        print(f"Hasil: {angka1} - {angka2} = {hasil}")
+    elif operasi == '*':
+        hasil = angka1 * angka2
+        print(f"Hasil: {angka1} * {angka2} = {hasil}")
+    elif operasi == '/':
+        if angka2 == 0:
+            print("Error! Tidak bisa membagi dengan nol.")
+        else:
+            hasil = angka1 / angka2
+            print(f"Hasil: {angka1} / {angka2} = {hasil}")
+    else:
+        print("Operasi tidak dikenal!")
+</code></pre>
+            </article>
+
+            <article class="card">
+                <h3>2. Game Tebak Angka</h3>
+                <p><strong>Deskripsi:</strong> Program akan memilih sebuah angka acak (misalnya antara 1-100). Pengguna harus menebak angka tersebut. Program akan memberikan petunjuk apakah tebakan pengguna "terlalu tinggi" atau "terlalu rendah".</p>
+                <p><strong>Tujuan Pembelajaran:</strong></p>
+                <ul>
+                    <li>Menggunakan modul <code>random</code>.</li>
+                    <li>Menggunakan perulangan <code>while</code>.</li>
+                    <li>Logika perbandingan dengan <code>if-elif-else</code>.</li>
+                </ul>
+                <p><strong>Langkah-langkah:</strong></p>
+                <ol>
+                    <li>Import modul `random`.</li>
+                    <li>Gunakan `random.randint(1, 100)` untuk menghasilkan angka rahasia antara 1 dan 100.</li>
+                    <li>Buat loop `while True` agar pengguna bisa menebak terus-menerus.</li>
+                    <li>Minta pengguna menebak angka.</li>
+                    <li>Ubah input pengguna menjadi integer.</li>
+                    <li>Bandingkan tebakan pengguna dengan angka rahasia.</li>
+                    <li>Jika tebakan benar, cetak pesan kemenangan dan hentikan loop (`break`).</li>
+                    <li>Jika salah, berikan petunjuk "terlalu tinggi" atau "terlalu rendah".</li>
+                    <li>Tambahkan hitungan jumlah tebakan untuk membuatnya lebih menarik.</li>
+                </ol>
+                <p><strong>Contoh Kode:</strong></p>
+                <pre><code># Game Tebak Angka
+import random
+
+print("=== Game Tebak Angka (1-100) ===")
+
+# Komputer memilih angka acak
+angka_rahasia = random.randint(1, 100)
+jumlah_tebakan = 0
+
+while True:
+    try:
+        # Meminta pengguna menebak
+        tebakan = int(input("Masukkan tebakanmu: "))
+        jumlah_tebakan += 1
+
+        # Memeriksa tebakan
+        if tebakan < angka_rahasia:
+            print("Terlalu rendah! Coba lagi.")
+        elif tebakan > angka_rahasia:
+            print("Terlalu tinggi! Coba lagi.")
+        else:
+            print(f"Selamat! Kamu berhasil menebak angkanya, yaitu {angka_rahasia}.")
+            print(f"Kamu memerlukan {jumlah_tebakan} tebakan.")
+            break # Keluar dari loop
+    except ValueError:
+        print("Input tidak valid! Harap masukkan angka bulat.")
+</code></pre>
+            </article>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Aly belajar Python</p>
+        </div>
+    </footer>
+</body>
+</html>

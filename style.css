@@ -1,0 +1,240 @@
+/* Reset & Basic Styling */
+:root {
+    --bg-color: #1a1a1a;
+    --primary-color: #2d2d2d;
+    --secondary-color: #3c3c3c;
+    --font-color: #e0e0e0;
+    --accent-color: #00aaff;
+    --border-color: #444;
+    --code-bg: #282c34;
+    --code-font: #abb2bf;
+    --shadow-color: rgba(0, 0, 0, 0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--font-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #33bbff;
+}
+
+/* Header */
+.header {
+    background-color: var(--primary-color);
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.header h1 a {
+    color: var(--font-color);
+    font-size: 2rem;
+}
+
+.header p {
+    color: var(--font-color);
+    opacity: 0.8;
+}
+
+/* Main Layout */
+.main-layout {
+    display: flex;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+    flex: 0 0 250px;
+    background-color: var(--primary-color);
+    padding: 20px;
+    border-radius: 8px;
+    align-self: flex-start;
+}
+
+.navigation h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+.navigation ul {
+    list-style: none;
+}
+
+.navigation ul li {
+    margin-bottom: 10px;
+}
+
+.navigation .nav-link {
+    display: block;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.navigation .nav-link:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Content Area */
+.content {
+    flex: 1;
+}
+
+.card {
+    background-color: var(--primary-color);
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px var(--shadow-color);
+}
+
+.card h2, .card h3 {
+    color: var(--accent-color);
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.card h2:first-child, .card h3:first-child {
+    margin-top: 0;
+}
+
+.card p, .card ul {
+    margin-bottom: 15px;
+}
+
+.card ul {
+    padding-left: 20px;
+}
+
+/* Code Blocks */
+pre {
+    background-color: var(--code-bg);
+    color: var(--code-font);
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto;
+    font-family: 'Consolas', 'Monaco', 'Andale Mono', 'Ubuntu Mono', monospace;
+    font-size: 0.95rem;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+code {
+    font-family: 'Consolas', 'Monaco', 'Andale Mono', 'Ubuntu Mono', monospace;
+}
+
+/* Syntax Highlighting (Manual & Simple) */
+.code-comment { color: #5c6370; font-style: italic; } /* Comment */
+.code-keyword { color: #c678dd; } /* import, from, def, return, if, else */
+.code-string { color: #98c379; } /* "string" */
+.code-function { color: #61afef; } /* print(), len() */
+.code-number { color: #d19a66; } /* 123, 3.14 */
+.code-variable { color: #e06c75; } /* variable names */
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    border-top: 1px solid var(--border-color);
+    font-size: 0.9rem;
+    color: var(--font-color);
+    opacity: 0.7;
+}
+
+/* Call to Action Buttons */
+.cta-buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+}
+
+.btn-primary:hover {
+    background-color: #33bbff;
+    color: var(--bg-color);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+}
+
+.btn-secondary:hover {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+}
+
+
+/* Note and Exercise Boxes */
+.note, .exercise {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 5px;
+    border-left: 5px solid;
+}
+
+.note {
+    background-color: rgba(0, 170, 255, 0.1);
+    border-left-color: var(--accent-color);
+}
+
+.exercise {
+    background-color: rgba(152, 195, 121, 0.1);
+    border-left-color: #98c379;
+}
+
+.note h4, .exercise h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.note h4 {
+    color: var(--accent-color);
+}
+
+.exercise h4 {
+    color: #98c379;
+}
+

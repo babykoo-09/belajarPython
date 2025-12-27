@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Percabangan (If-Else) - Belajar Python</title>
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1><a href="../../index.html">Belajar Python</a></h1>
+            <p>Panduan Pemrograman Python Open Source</p>
+        </div>
+    </header>
+
+    <div class="main-layout container">
+        <aside class="sidebar">
+            <nav class="navigation">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="../../index.html" class="nav-link">Home</a></li>
+                    <li><a href="../../roadmap.html" class="nav-link">Roadmap</a></li>
+                    <li><a href="../index.html" class="nav-link">Materi</a></li>
+                    <li><a href="../../projects.html" class="nav-link">Project Mini</a></li>
+                    <li><a href="../../kontribusi.html" class="nav-link">Kontribusi</a></li>
+                    <li><a href="../../tentang.html" class="nav-link">Tentang</a></li>
+                </ul>
+                 <a href="../index.html" class="nav-link"><strong>&larr; Kembali ke Daftar Materi</strong></a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <article class="card">
+                <h2>Percabangan (If, Elif, Else)</h2>
+                <p>
+                    Percabangan itu ibarat ngasih kemampuan program buat mikir dan ngambil keputusan. "Kalau kondisi A terpenuhi, lakukan ini. Kalau nggak, coba cek kondisi B. Kalau semua nggak cocok, yaudah lakuin itu." Logika dasarnya seperti itu.
+                </p>
+
+                <h3>Struktur <code>if</code> Sederhana</h3>
+                <p>Ini bentuk paling dasar. Kode di dalamnya cuma akan dijalankan <strong>kalau</strong> kondisinya terpenuhi (bernilai <code>True</code>).</p>
+                
+                <h4>Contoh Kode:</h4>
+                <pre><code class="code-variable">umur</span> = <span class="code-number">20</span>
+<span class="code-keyword">if</span> <span class="code-variable">umur</span> >= <span class="code-number">17</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Anda sudah dewasa dan boleh memiliki SIM."</span>)</code></pre>
+                
+                <h4>Contoh Output:</h4>
+                <pre>Anda sudah dewasa dan boleh memiliki SIM.</pre>
+
+                <h3>Opsi Lain dengan <code>else</code></h3>
+                <p>Gimana kalau kondisinya salah (<code>False</code>)? Nah, blok <code>else</code> inilah yang akan dijalankan sebagai alternatif.</p>
+                
+                <h4>Contoh Kode:</h4>
+                <pre><code class="code-variable">nilai</span> = <span class="code-number">65</span>
+<span class="code-keyword">if</span> <span class="code-variable">nilai</span> >= <span class="code-number">75</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Selamat, Anda lulus!"</span>)
+<span class="code-keyword">else</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Tetap semangat, jangan menyerah!"</span>)</code></pre>
+
+                <h4>Contoh Output:</h4>
+                <pre>Tetap semangat, jangan menyerah!</pre>
+
+                <h3>Banyak Kondisi dengan <code>elif</code></h3>
+                <p><code>elif</code> adalah kependekan dari "else if". Ini kita pakai kalau ada lebih dari dua kemungkinan. Python akan mengecek dari atas ke bawah dan berhenti di kondisi pertama yang <code>True</code>.</p>
+                
+                <h4>Contoh Kode:</h4>
+                <pre><code class="code-variable">skor</span> = <span class="code-number">88</span>
+<span class="code-keyword">if</span> <span class="code-variable">skor</span> >= <span class="code-number">90</span>:
+    <span class="code-variable">grade</span> = <span class="code-string">"A"</span>
+<span class="code-keyword">elif</span> <span class="code-variable">skor</span> >= <span class="code-number">80</span>:
+    <span class="code-variable">grade</span> = <span class="code-string">"B"</span>
+<span class="code-keyword">elif</span> <span class="code-variable">skor</span> >= <span class="code-number">70</span>:
+    <span class="code-variable">grade</span> = <span class="code-string">"C"</span>
+<span class="code-keyword">else</span>:
+    <span class="code-variable">grade</span> = <span class="code-string">"D"</span>
+
+<span class="code-function">print</span>(<span class="code-string">"Grade Anda adalah:"</span>, <span class="code-variable">grade</span>)</code></pre>
+
+                 <h4>Contoh Output:</h4>
+                <pre>Grade Anda adalah: B</pre>
+
+                <div class="note">
+                    <h4>Catatan Penting</h4>
+                    <p>Perhatikan <strong>indentasi</strong> (jarak menjorok ke dalam) setelah baris <code>if</code>, <code>elif</code>, dan <code>else</code>. Python sangat ketat soal ini! Indentasi inilah yang menandakan blok kode mana yang jadi bagian dari sebuah kondisi.</p>
+                </div>
+
+                <div class="exercise">
+                    <h4>Latihan Kecil</h4>
+                    <p>Buat program yang meminta input sebuah angka dari pengguna. Jika angka itu positif, tampilkan "Angka Positif". Jika negatif, tampilkan "Angka Negatif". Jika nol, tampilkan "Angka Nol".</p>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Proyek Belajar Python Open Source.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input & Output - Belajar Python</title>
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1><a href="../../index.html">Belajar Python</a></h1>
+            <p>Panduan Pemrograman Python Open Source</p>
+        </div>
+    </header>
+
+    <div class="main-layout container">
+        <aside class="sidebar">
+            <nav class="navigation">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="../../index.html" class="nav-link">Home</a></li>
+                    <li><a href="../../roadmap.html" class="nav-link">Roadmap</a></li>
+                    <li><a href="../index.html" class="nav-link">Materi</a></li>
+                    <li><a href="../../projects.html" class="nav-link">Project Mini</a></li>
+                    <li><a href="../../kontribusi.html" class="nav-link">Kontribusi</a></li>
+                    <li><a href="../../tentang.html" class="nav-link">Tentang</a></li>
+                </ul>
+                 <a href="../index.html" class="nav-link"><strong>&larr; Kembali ke Daftar Materi</strong></a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <article class="card">
+                <h2>Input & Output</h2>
+                <p>
+                    Program yang bagus itu bisa berinteraksi dengan penggunanya. Di Python, kita pakai fungsi <code>print()</code> untuk "ngomong" ke pengguna (output) dan <code>input()</code> untuk "dengerin" pengguna (input).
+                </p>
+
+                <h3>Menampilkan Output dengan <code>print()</code></h3>
+                <p>Fungsi ini udah sering kita pakai. Gunanya buat nampilin apa aja ke layar, entah itu teks, angka, atau isi variabel.</p>
+                
+                <h4>Contoh Kode:</h4>
+                <pre><code class="code-variable">nama</span> = <span class="code-string">"Budi"</span>
+<code class="code-variable">umur</span> = <span class="code-number">25</span>
+<span class="code-function">print</span>(<span class="code-string">"Halo, nama saya"</span>, <span class="code-variable">nama</span>)
+<span class="code-function">print</span>(<span class="code-string">"Umur saya"</span>, <span class="code-variable">umur</span>, <span class="code-string">"tahun."</span>)</code></pre>
+                
+                <h4>Contoh Output:</h4>
+                <pre>Halo, nama saya Budi
+Umur saya 25 tahun.</pre>
+
+                <h3>Menerima Input dengan <code>input()</code></h3>
+                <p>Fungsi ini akan nge-pause program dan nunggu pengguna ngetik sesuatu lalu menekan Enter. Apa pun yang diketik pengguna akan dianggap sebagai string (teks).</p>
+                
+                <h4>Contoh Kode:</h4>
+                <pre><code class="code-function">print</span>(<span class="code-string">"Siapa namamu?"</span>)
+<code class="code-variable">nama_pengguna</span> = <span class="code-function">input</span>()
+<span class="code-function">print</span>(<span class="code-string">"Halo,"</span>, <span class="code-variable">nama_pengguna</span>, <span class="code-string">"! Senang bertemu denganmu."</span>)</code></pre>
+
+                <h4>Contoh Output (Interaktif):</h4>
+                <pre>Siapa namamu?
+(Pengguna mengetik: Clara)
+Halo, Clara! Senang bertemu denganmu.</pre>
+
+                <div class="note">
+                    <h4>Catatan Penting</h4>
+                    <p>Ingat, fungsi <code>input()</code> selalu menghasilkan <strong>string</strong>. Kalau kamu butuh angka buat perhitungan, kamu harus konversi dulu pakai <code>int()</code> atau <code>float()</code>. <br>Contoh: <code>umur = int(input("Masukkan umurmu: "))</code></p>
+                </div>
+
+                <div class="exercise">
+                    <h4>Latihan Kecil</h4>
+                    <p>Buat program yang menanyakan nama dan tahun lahir pengguna. Setelah itu, hitung umur mereka (tahun sekarang - tahun lahir) dan tampilkan sapaan seperti: "Halo [Nama], umurmu sekarang adalah [Umur] tahun."</p>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Proyek Belajar Python Open Source.</p>
+        </div>
+    </footer>
+</body>
+</html>
